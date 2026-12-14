@@ -1,6 +1,6 @@
 from bisect import*
 from glob import*
-f,=glob('/inp*/*')
+f,=glob('/input/*')
 o=open(f.replace('in','out'),'w')
 for l in[*open(f)][2::2]:
  d=[]
